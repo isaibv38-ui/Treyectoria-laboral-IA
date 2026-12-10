@@ -2,6 +2,7 @@
 from pathlib import Path
 import os
 import re
+import traceback
 
 import pymupdf
 
@@ -50,8 +51,11 @@ class ImssReader:
                 try:
                     recognized = self.ocr.read(page)
                 except Exception as exc:
+                    # Diagnóstico local en terminal; no guardar ni transmitir datos del expediente.
+                    traceback.print_exc()
                     # No publicar un resultado que omita silenciosamente páginas escaneadas.
                     raise ValueError(f"IMSS: no fue posible procesar la página {native.number} con {type(self.ocr).__name__} (RapidOCR/PaddleOCR). {type(exc).__name__}: "
+                                     "Consulte la causa detallada en la terminal de PowerShell. "
                                      "Compruebe instalación del extra IMSS y modelos OCR.") from exc
                 if not recognized.text.strip():
                     warnings.append(f"Página {native.number}: OCR no encontró texto; revisar la constancia.")

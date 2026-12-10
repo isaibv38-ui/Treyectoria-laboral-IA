@@ -16,22 +16,22 @@ class RapidOCRReader:
             if self.factory is not None:
                 self._engine = self.factory()
             else:
-                from rapidocr import RapidOCR
+                from rapidocr import EngineType, LangCls, ModelType, OCRVersion, RapidOCR
                 params = {
-                    "Det.engine_type": "onnxruntime",
+                    "Det.engine_type": EngineType.ONNXRUNTIME,
                     "Det.lang_type": "es",
-                    "Det.ocr_version": "PP-OCRv6",
-                    "Det.model_type": "small",
+                    "Det.ocr_version": OCRVersion.PPOCRV6,
+                    "Det.model_type": ModelType.SMALL,
                     "Det.limit_side_len": 2400,
                     "Det.limit_type": "max",
-                    "Rec.engine_type": "onnxruntime",
+                    "Rec.engine_type": EngineType.ONNXRUNTIME,
                     "Rec.lang_type": "es",
-                    "Rec.ocr_version": "PP-OCRv6",
-                    "Rec.model_type": "small",
-                    "Cls.engine_type": "onnxruntime",
-                    "Cls.lang_type": "ch",
-                    "Cls.ocr_version": "PP-OCRv5",
-                    "Cls.model_type": "mobile",
+                    "Rec.ocr_version": OCRVersion.PPOCRV6,
+                    "Rec.model_type": ModelType.SMALL,
+                    "Cls.engine_type": EngineType.ONNXRUNTIME,
+                    "Cls.lang_type": LangCls.CH,
+                    "Cls.ocr_version": OCRVersion.PPOCRV4,
+                    "Cls.model_type": ModelType.MOBILE,
                     "Global.max_side_len": 2400,
                     "Global.text_score": .35,
                     "EngineConfig.onnxruntime.intra_op_num_threads": 2,

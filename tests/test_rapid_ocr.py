@@ -17,3 +17,17 @@ class RapidOCRTests(unittest.TestCase):
             self.assertEqual(output.text, "A\nB")
             self.assertEqual(output.lines[0].bbox, (10.,5.,30.,15.))
             self.assertEqual(output.lines[1].confidence, .70)
+
+    def test_real_configuration_without_downloading_models(self):
+        # RapidOCR >=3.10 inicializa los modelos de forma diferida.
+        # Esta prueba verifica el contrato real de parámetros, sin inferencia ni red.
+        try:
+            from rapidocr import EngineType, OCRVersion, ModelType
+        except ImportError:
+            self.skipTest("Instale el extra imss para probar la configuración real")
+        engine = RapidOCRReader()._get_engine()
+        self.assertEqual(engine.cfg.Det.engine_type, EngineType.ONNXRUNTIME)
+        self.assertEqual(engine.cfg.Det.ocr_version, OCRVersion.PPOCRV6)
+        self.assertEqual(engine.cfg.Rec.model_type, ModelType.SMALL)
+        self.assertEqual(engine.cfg.Rec.lang_type, "es")
+        self.assertEqual(engine.cfg.Cls.ocr_version, OCRVersion.PPOCRV4)
