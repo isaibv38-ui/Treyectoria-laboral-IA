@@ -1,0 +1,1041 @@
+{
+  "metadata": {
+    "descripcion": "Catálogo histórico de claves de ramo del Presupuesto de Egresos de la Federación (PEF) de México y claves sectoriales empleadas por la SHCP para entidades y empresas públicas.",
+    "fuente": "Secretaría de Hacienda y Crédito Público (SHCP) y decretos del PEF aprobados por la Cámara de Diputados y publicados en el Diario Oficial de la Federación (DOF).",
+    "periodo": "2000-2026",
+    "ejercicio_de_corte": 2026,
+    "total_claves": 55,
+    "claves_activas_en_2026": 47,
+    "criterios": {
+      "cobertura": "Incluye las claves numéricas de dos dígitos de los ramos en el desglose original del gasto aprobado de cada ejercicio, incluso los de importe cero. También incluye las claves sectoriales 50 a 53 usadas en la información analítica. Las claves de unidad responsable y de entidad son catálogos distintos.",
+      "historial": "inicio y fin son ejercicios fiscales inclusivos. fin nulo significa que el tramo llega al PEF 2026. Un hueco señala ejercicios sin asignación separada bajo esa clave en el desglose original. El inicio en 2000 es el límite de observación.",
+      "estatus_actual": "Activo significa que la clave aparece en el PEF o sus analíticos de 2026. Extinto significa que dejó de aparecer con esa clave al corte. El estatus se refiere a la clave presupuestaria.",
+      "tipo": "Agrupación presupuestaria del último ejercicio registrado. historial_tipo detalla cambios relevantes de agrupación. Autónomo incluye a los Poderes Legislativo y Judicial y sigue la agrupación de Hacienda para los ramos 32 y 40.",
+      "siglas": "Siglas o nombre corto de la institución, o abreviatura presupuestaria de uso común. Un valor nulo indica que no se asignó una abreviatura. Para cruces por ejercicio se usa id_ramo junto con el año.",
+      "denominacion": "Se respeta el nombre del ramo en el PEF original. Se normalizan mayúsculas, saltos de línea y notas al pie. Los cambios institucionales durante el ejercicio pueden figurar antes en los registros de personal o en la Cuenta Pública.",
+      "clave_26": "El ramo 26 no figura como ramo independiente en el desglose anual de 2000 a 2026.",
+      "claves_50_a_53": "Para estas cuatro claves, inicio es el primer ejercicio documentado aquí con esa clave sectorial. El IMSS y el ISSSTE ya figuraban en el decreto de 2000 con claves de entidad. Las notas y guías complementarias permiten distinguir ambas codificaciones."
+    },
+    "fuentes_por_ejercicio": {
+      "2000": "https://www.asf.gob.mx/trans/informes/ir2000i/ir2000/Compila2000/leyes/32pef2000/pef2000.htm",
+      "2001": "https://sidof.segob.gob.mx/notas/docFuente/2065188",
+      "2002": "https://sidof.segob.gob.mx/notas/docFuente/737410",
+      "2003": "https://sidof.segob.gob.mx/notas/docFuente/717016",
+      "2004": "https://www.asf.gob.mx/Trans/Informes/ir2004i/Compila/compila/8PEF04.pdf",
+      "2005": "https://www.diputados.gob.mx/LeyesBiblio/abro/PEF05_abro.pdf",
+      "2006": "https://www.diputados.gob.mx/LeyesBiblio/abro/PEF_2006_abro.pdf",
+      "2007": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2007/PEF_2007_orig_28dic06.pdf",
+      "2008": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2008/PEF_2008_orig_13dic07.pdf",
+      "2009": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2009/PEF_2009_orig_28nov08.pdf",
+      "2010": "https://www.conafe.gob.mx/transparencia1/libro-blanco/2-anexos-edu-inicial/anexo1/anexo18/presupuesto-egresos-federacion-2010.pdf",
+      "2011": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2011/PEF_2011_orig_07dic10.pdf",
+      "2012": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2012/PEF_2012_orig_12dic11.pdf",
+      "2013": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2013/PEF_2013_orig_27dic12.pdf",
+      "2014": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2014/PEF_2014_orig_03dic13.pdf",
+      "2015": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2015/PEF_2015_orig_03dic14.pdf",
+      "2016": "https://www.fonacot.gob.mx/nosotros/Documents/Presupuesto%20de%20Egresos%20de%20la%20Fedraci%C3%B3n%202016.pdf",
+      "2017": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2017/PEF_2017_orig_30nov16.pdf",
+      "2018": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2018/PEF_2018_orig_29nov17.pdf",
+      "2019": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2019/PEF_2019_orig_28dic18.pdf",
+      "2020": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2020/PEF_2020_orig_11dic19.pdf",
+      "2021": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2021/PEF_2021_orig_30nov20.pdf",
+      "2022": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2022/PEF_2022_orig_29nov21.pdf",
+      "2023": "https://gaceta.diputados.gob.mx/PDF/65/2022/nov/DOF28NOV2022-Presupuesto2023.pdf",
+      "2024": "https://dof.gob.mx/2023/SHCP/PEF_2024.html",
+      "2025": "https://www.diputados.gob.mx/LeyesBiblio/abro/pef_2025/PEF_2025_abro.pdf",
+      "2026": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf"
+    },
+    "fuentes_complementarias": [
+      {
+        "ejercicio": 2000,
+        "descripcion": "Decreto del PEF 2000, entidades de control presupuestario directo",
+        "url": "https://www.asf.gob.mx/trans/informes/ir2000i/ir2000/Compila2000/leyes/32pef2000/pef2000.htm"
+      },
+      {
+        "ejercicio": 2001,
+        "descripcion": "SHCP, catálogo de proyectos del ciclo 2001, claves sectoriales 50 y 51 (documento de programación del proyecto)",
+        "url": "https://www.apartados.hacienda.gob.mx/presupuesto/temas/ppef/2001/temas/catalogos/py.pdf#page=74"
+      },
+      {
+        "ejercicio": 2014,
+        "descripcion": "SHCP, guía de analíticos aprobados, clave sectorial y clave de entidad",
+        "url": "https://www.shcp.gob.mx/EGRESOS/PEF/analiticos/Documents/guia_anal%C3%ADticos_presupuestarios_2014a.pdf#page=28"
+      },
+      {
+        "ejercicio": 2015,
+        "descripcion": "SHCP, analíticos del PEF aprobado, Pemex y CFE agrupados en Energía",
+        "url": "https://www.pef.hacienda.gob.mx/work/models/PEF/Analiticos_Historico/2015/Autorizado/Guia_de_analiticos_presupuestarios_%202015_PEF_Aprobado.pdf#page=29"
+      },
+      {
+        "ejercicio": 2016,
+        "descripcion": "SHCP, analíticos del PEF aprobado, sectores 52 y 53",
+        "url": "https://www.pef.hacienda.gob.mx/work/models/PEF/Analiticos_Historico/2016/Autorizado/Guia_de_analiticos_presupuestarios_2016_PEF_Aprobado.pdf#page=33"
+      },
+      {
+        "ejercicio": 2026,
+        "descripcion": "SHCP, guía de analíticos del PEF aprobado, empresas públicas y entidades de control directo",
+        "url": "https://www.pef.hacienda.gob.mx/work/models/PEF/Analiticos_Historico/2026/Autorizado/Guia_de_analiticos_presupuestarios_2026_PEF.pdf#page=29"
+      },
+      {
+        "ejercicio": 2007,
+        "descripcion": "CEFP, incorporación del FAFEF al ramo 33",
+        "url": "https://www.cefp.gob.mx/intr/edocumentos/pdf/cefp/2009/cefp0542009.pdf#page=39"
+      },
+      {
+        "ejercicio": 2014,
+        "descripcion": "INE, inicio de operaciones el 4 de abril de 2014",
+        "url": "https://portalanterior.ine.mx/archivos2/portal/historico/contenido/recursos/IFE-v2/DS/DS-GacetasElectorales_INE/2016/Gaceta-013/PDF119.pdf#page=1"
+      },
+      {
+        "ejercicio": 2016,
+        "descripcion": "Cuenta Pública, cambio de sector del programa P003 al ramo 48 en 2016",
+        "url": "https://www.cuentapublica.hacienda.gob.mx/work/models/CP/2017/tomo/III/E_SED_A.pdf#page=5"
+      },
+      {
+        "ejercicio": 2019,
+        "descripcion": "Cuenta Pública, reorganización de Seguridad y transición de PGR a FGR",
+        "url": "https://www.cuentapublica.hacienda.gob.mx/work/models/CP/2019/tomo/III/PEJ.02.NEF.pdf#page=46"
+      },
+      {
+        "ejercicio": 2026,
+        "descripcion": "SHCP, agrupación de los ramos 32 y 40 con los autónomos",
+        "url": "https://www.transparenciapresupuestaria.gob.mx/es/PTP/Infografia_PEF_2026"
+      }
+    ]
+  },
+  "ramos": [
+    {
+      "id_ramo": "01",
+      "tipo": "Autónomo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Poder Legislativo",
+          "siglas": "PL",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "02",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Presidencia de la República",
+          "siglas": "PR",
+          "inicio": 2000,
+          "fin": 2013,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Oficina de la Presidencia de la República",
+          "siglas": "OPR",
+          "inicio": 2014,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2014 sustituye la denominación «Presidencia de la República»."
+        }
+      ]
+    },
+    {
+      "id_ramo": "03",
+      "tipo": "Autónomo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Poder Judicial",
+          "siglas": "PJF",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "04",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Gobernación",
+          "siglas": "SEGOB",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "05",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Relaciones Exteriores",
+          "siglas": "SRE",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "06",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Hacienda y Crédito Público",
+          "siglas": "SHCP",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "07",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Defensa Nacional",
+          "siglas": "SEDENA",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "08",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Agricultura, Ganadería y Desarrollo Rural",
+          "siglas": "SAGAR",
+          "inicio": 2000,
+          "fin": 2000,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación",
+          "siglas": "SAGARPA",
+          "inicio": 2001,
+          "fin": 2018,
+          "motivo_cambio": "El PEF incorpora pesca y alimentación en el nombre del ramo."
+        },
+        {
+          "nombre": "Agricultura y Desarrollo Rural",
+          "siglas": "SADER",
+          "inicio": 2019,
+          "fin": null,
+          "motivo_cambio": "El PEF adopta la denominación de la Secretaría de Agricultura y Desarrollo Rural."
+        }
+      ]
+    },
+    {
+      "id_ramo": "09",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Comunicaciones y Transportes",
+          "siglas": "SCT",
+          "inicio": 2000,
+          "fin": 2021,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Infraestructura, Comunicaciones y Transportes",
+          "siglas": "SICT",
+          "inicio": 2022,
+          "fin": null,
+          "motivo_cambio": "Primer PEF aprobado que incorpora Infraestructura en el nombre del ramo."
+        }
+      ]
+    },
+    {
+      "id_ramo": "10",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Comercio y Fomento Industrial",
+          "siglas": "SECOFI",
+          "inicio": 2000,
+          "fin": 2000,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Economía",
+          "siglas": "SE",
+          "inicio": 2001,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2001 sustituye la denominación «Comercio y Fomento Industrial»."
+        }
+      ]
+    },
+    {
+      "id_ramo": "11",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Educación Pública",
+          "siglas": "SEP",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "12",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Salud",
+          "siglas": "SSA",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "13",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Marina",
+          "siglas": "SEMAR",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "14",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Trabajo y Previsión Social",
+          "siglas": "STPS",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "15",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Reforma Agraria",
+          "siglas": "SRA",
+          "inicio": 2000,
+          "fin": 2013,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Desarrollo Agrario, Territorial y Urbano",
+          "siglas": "SEDATU",
+          "inicio": 2014,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2013 aún asignó el ramo a Reforma Agraria. El de 2014 ya utiliza la denominación de SEDATU."
+        }
+      ]
+    },
+    {
+      "id_ramo": "16",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Medio Ambiente, Recursos Naturales y Pesca",
+          "siglas": "SEMARNAP",
+          "inicio": 2000,
+          "fin": 2000,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Medio Ambiente y Recursos Naturales",
+          "siglas": "SEMARNAT",
+          "inicio": 2001,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2001 sustituye la denominación «Medio Ambiente, Recursos Naturales y Pesca»."
+        }
+      ]
+    },
+    {
+      "id_ramo": "17",
+      "tipo": "Administrativo",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Procuraduría General de la República",
+          "siglas": "PGR",
+          "inicio": 2000,
+          "fin": 2019,
+          "motivo_cambio": "El último PEF que asigna recursos con la denominación PGR es el de 2019. La Fiscalía aparece en el ramo 49 a partir del PEF de 2020."
+        }
+      ]
+    },
+    {
+      "id_ramo": "18",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Energía",
+          "siglas": "SENER",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "19",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Aportaciones a Seguridad Social",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "20",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Desarrollo Social",
+          "siglas": "SEDESOL",
+          "inicio": 2000,
+          "fin": 2018,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Bienestar",
+          "siglas": "BIENESTAR",
+          "inicio": 2019,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2019 sustituye la denominación «Desarrollo Social»."
+        }
+      ]
+    },
+    {
+      "id_ramo": "21",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Turismo",
+          "siglas": "SECTUR",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "22",
+      "tipo": "Autónomo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Instituto Federal Electoral",
+          "siglas": "IFE",
+          "inicio": 2000,
+          "fin": 2014,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Instituto Nacional Electoral",
+          "siglas": "INE",
+          "inicio": 2015,
+          "fin": null,
+          "motivo_cambio": "Primer PEF aprobado con la denominación INE. El instituto inició operaciones durante 2014."
+        }
+      ]
+    },
+    {
+      "id_ramo": "23",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Provisiones Salariales y Económicas",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "24",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Deuda Pública",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "25",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Previsiones y Aportaciones para los Sistemas de Educación Básica y Normal",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": 2000,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Previsiones y Aportaciones para los Sistemas de Educación Básica, Normal, Tecnológica y de Adultos",
+          "siglas": null,
+          "inicio": 2001,
+          "fin": null,
+          "motivo_cambio": "Se incorporan la educación tecnológica y la de adultos en el nombre presupuestario."
+        }
+      ]
+    },
+    {
+      "id_ramo": "27",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Contraloría y Desarrollo Administrativo",
+          "siglas": "SECODAM",
+          "inicio": 2000,
+          "fin": 2003,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Función Pública",
+          "siglas": "SFP",
+          "inicio": 2004,
+          "fin": 2024,
+          "motivo_cambio": "El PEF de 2004 sustituye la denominación «Contraloría y Desarrollo Administrativo»."
+        },
+        {
+          "nombre": "Anticorrupción y Buen Gobierno",
+          "siglas": "SABG",
+          "inicio": 2025,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2025 sustituye la denominación «Función Pública»."
+        }
+      ]
+    },
+    {
+      "id_ramo": "28",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Participaciones a Entidades Federativas y Municipios",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "29",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Erogaciones para las Operaciones y Programas de Saneamiento Financiero",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "El ramo figura en el desglose presupuestario incluso en ejercicios con asignación aprobada de cero pesos."
+        }
+      ]
+    },
+    {
+      "id_ramo": "30",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Adeudos de Ejercicios Fiscales Anteriores",
+          "siglas": "ADEFAS",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "31",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Tribunales Agrarios",
+          "siglas": "TA",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "32",
+      "tipo": "Autónomo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Tribunal Fiscal de la Federación",
+          "siglas": "TFF",
+          "inicio": 2000,
+          "fin": 2001,
+          "motivo_cambio": "Denominación del ramo al inicio del periodo estudiado."
+        },
+        {
+          "nombre": "Tribunal Federal de Justicia Fiscal y Administrativa",
+          "siglas": "TFJFA",
+          "inicio": 2002,
+          "fin": 2016,
+          "motivo_cambio": "El PEF de 2002 sustituye la denominación «Tribunal Fiscal de la Federación»."
+        },
+        {
+          "nombre": "Tribunal Federal de Justicia Administrativa",
+          "siglas": "TFJA",
+          "inicio": 2017,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2017 sustituye la denominación «Tribunal Federal de Justicia Fiscal y Administrativa»."
+        }
+      ],
+      "historial_tipo": [
+        {
+          "inicio": 2000,
+          "fin": 2011,
+          "tipo": "Administrativo"
+        },
+        {
+          "inicio": 2012,
+          "fin": null,
+          "tipo": "Autónomo",
+          "nota": "Desde el PEF de 2012 el Anexo 1 presenta al Tribunal en un renglón separado de los ramos administrativos. Se usa la agrupación presupuestaria de Hacienda para el tribunal."
+        }
+      ]
+    },
+    {
+      "id_ramo": "33",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Aportaciones Federales para Entidades Federativas y Municipios",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "34",
+      "tipo": "General",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Erogaciones para los Programas de Apoyo a Ahorradores y Deudores de la Banca",
+          "siglas": null,
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "35",
+      "tipo": "Autónomo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Comisión Nacional de los Derechos Humanos",
+          "siglas": "CNDH",
+          "inicio": 2000,
+          "fin": null,
+          "motivo_cambio": "Sin cambios de denominación en los PEF de 2000 a 2026."
+        }
+      ]
+    },
+    {
+      "id_ramo": "36",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Seguridad Pública",
+          "siglas": "SSP",
+          "inicio": 2001,
+          "fin": 2013,
+          "motivo_cambio": "El ramo aparece por separado para Seguridad Pública hasta el PEF de 2013, inclusive."
+        },
+        {
+          "nombre": "Seguridad y Protección Ciudadana",
+          "siglas": "SSPC",
+          "inicio": 2020,
+          "fin": null,
+          "motivo_cambio": "Reaparece como asignación separada. En el PEF de 2019 los recursos destinados a la SSPC estaban previstos en Gobernación para su transferencia."
+        }
+      ]
+    },
+    {
+      "id_ramo": "37",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Consejería Jurídica del Ejecutivo Federal",
+          "siglas": "CJEF",
+          "inicio": 2002,
+          "fin": null,
+          "motivo_cambio": "Primera asignación como ramo propio en el periodo. El PEF de 2001 identificaba a la Consejería dentro del ramo 02."
+        }
+      ]
+    },
+    {
+      "id_ramo": "38",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Consejo Nacional de Ciencia y Tecnología",
+          "siglas": "CONACYT",
+          "inicio": 2003,
+          "fin": 2023,
+          "motivo_cambio": "El PEF de 2003 incorpora la asignación independiente con esta clave."
+        },
+        {
+          "nombre": "Humanidades, Ciencias, Tecnologías e Innovación",
+          "siglas": "CONAHCYT",
+          "inicio": 2024,
+          "fin": 2024,
+          "motivo_cambio": "El PEF adopta una denominación temática para el ramo del Consejo Nacional de Humanidades, Ciencias y Tecnologías."
+        },
+        {
+          "nombre": "Ciencia, Humanidades, Tecnología e Innovación",
+          "siglas": "SECIHTI",
+          "inicio": 2025,
+          "fin": null,
+          "motivo_cambio": "El PEF identifica el ramo de la nueva Secretaría de Ciencia, Humanidades, Tecnología e Innovación."
+        }
+      ]
+    },
+    {
+      "id_ramo": "39",
+      "tipo": "General",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Programa de Apoyos para el Fortalecimiento de las Entidades Federativas",
+          "siglas": "PAFEF",
+          "inicio": 2003,
+          "fin": 2006,
+          "motivo_cambio": "El PAFEF figura como ramo general propio entre 2003 y 2006. Desde 2007 el FAFEF forma parte del ramo 33."
+        }
+      ]
+    },
+    {
+      "id_ramo": "40",
+      "tipo": "Autónomo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Información Nacional Estadística y Geográfica",
+          "siglas": "INEGI",
+          "inicio": 2009,
+          "fin": null,
+          "motivo_cambio": "Primera asignación separada para la información nacional estadística y geográfica. El ejecutor es el INEGI."
+        }
+      ]
+    },
+    {
+      "id_ramo": "41",
+      "tipo": "Autónomo",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Comisión Federal de Competencia Económica",
+          "siglas": "COFECE",
+          "inicio": 2014,
+          "fin": 2025,
+          "motivo_cambio": "El PEF de 2014 incorpora la asignación independiente con esta clave. El último PEF que conserva la clave es el de 2025."
+        }
+      ]
+    },
+    {
+      "id_ramo": "42",
+      "tipo": "Autónomo",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Instituto Nacional para la Evaluación de la Educación",
+          "siglas": "INEE",
+          "inicio": 2014,
+          "fin": 2019,
+          "motivo_cambio": "El PEF de 2014 incorpora la asignación independiente con esta clave. El último PEF que conserva la clave es el de 2019."
+        }
+      ]
+    },
+    {
+      "id_ramo": "43",
+      "tipo": "Autónomo",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Instituto Federal de Telecomunicaciones",
+          "siglas": "IFT",
+          "inicio": 2014,
+          "fin": 2025,
+          "motivo_cambio": "El PEF de 2014 incorpora la asignación independiente con esta clave. El último PEF que conserva la clave es el de 2025."
+        }
+      ]
+    },
+    {
+      "id_ramo": "44",
+      "tipo": "Autónomo",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Instituto Federal de Acceso a la Información y Protección de Datos",
+          "siglas": "IFAI",
+          "inicio": 2015,
+          "fin": 2015,
+          "motivo_cambio": "El PEF de 2015 incorpora la asignación independiente con esta clave."
+        },
+        {
+          "nombre": "Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales",
+          "siglas": "INAI",
+          "inicio": 2016,
+          "fin": 2025,
+          "motivo_cambio": "El PEF de 2016 sustituye la denominación «Instituto Federal de Acceso a la Información y Protección de Datos». El último PEF que conserva el ramo 44 es el de 2025."
+        }
+      ]
+    },
+    {
+      "id_ramo": "45",
+      "tipo": "Administrativo",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Comisión Reguladora de Energía",
+          "siglas": "CRE",
+          "inicio": 2015,
+          "fin": 2025,
+          "motivo_cambio": "El PEF de 2015 incorpora la asignación independiente con esta clave. El último PEF que conserva la clave es el de 2025."
+        }
+      ]
+    },
+    {
+      "id_ramo": "46",
+      "tipo": "Administrativo",
+      "estatus_actual": "Extinto",
+      "historial": [
+        {
+          "nombre": "Comisión Nacional de Hidrocarburos",
+          "siglas": "CNH",
+          "inicio": 2015,
+          "fin": 2025,
+          "motivo_cambio": "El PEF de 2015 incorpora la asignación independiente con esta clave. El último PEF que conserva la clave es el de 2025."
+        }
+      ]
+    },
+    {
+      "id_ramo": "47",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Entidades no Sectorizadas",
+          "siglas": null,
+          "inicio": 2016,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2016 incorpora la asignación independiente con esta clave."
+        }
+      ]
+    },
+    {
+      "id_ramo": "48",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Cultura",
+          "siglas": "CULTURA",
+          "inicio": 2017,
+          "fin": null,
+          "motivo_cambio": "Primera asignación original como ramo separado. Durante el ejercicio 2016 ya se trasladaron programas del ramo 11 al 48."
+        }
+      ]
+    },
+    {
+      "id_ramo": "49",
+      "tipo": "Autónomo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Fiscalía General de la República",
+          "siglas": "FGR",
+          "inicio": 2020,
+          "fin": null,
+          "motivo_cambio": "Primer PEF que identifica a la Fiscalía con el ramo 49. El decreto de 2019 aún consignaba a la PGR en el ramo 17."
+        }
+      ]
+    },
+    {
+      "id_ramo": "50",
+      "tipo": "Entidad de control presupuestario directo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Instituto Mexicano del Seguro Social",
+          "siglas": "IMSS",
+          "inicio": 2001,
+          "fin": null,
+          "motivo_cambio": "Primera clave sectorial de dos dígitos documentada aquí para el IMSS. El decreto de 2000 lo identifica con la clave de entidad 00641."
+        }
+      ]
+    },
+    {
+      "id_ramo": "51",
+      "tipo": "Entidad de control presupuestario directo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
+          "siglas": "ISSSTE",
+          "inicio": 2001,
+          "fin": null,
+          "motivo_cambio": "Primera clave sectorial de dos dígitos documentada aquí para el ISSSTE. El decreto de 2000 lo identifica con la clave de entidad 00637."
+        }
+      ]
+    },
+    {
+      "id_ramo": "52",
+      "tipo": "Empresa pública del Estado",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Petróleos Mexicanos",
+          "siglas": "PEMEX",
+          "inicio": 2016,
+          "fin": null,
+          "motivo_cambio": "La guía de analíticos del PEF 2016 presenta a Pemex en el sector 52. La de 2015 lo agrupaba en el sector 18, Energía."
+        }
+      ],
+      "historial_tipo": [
+        {
+          "inicio": 2016,
+          "fin": 2024,
+          "tipo": "Empresa productiva del Estado"
+        },
+        {
+          "inicio": 2025,
+          "fin": null,
+          "tipo": "Empresa pública del Estado"
+        }
+      ]
+    },
+    {
+      "id_ramo": "53",
+      "tipo": "Empresa pública del Estado",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Comisión Federal de Electricidad",
+          "siglas": "CFE",
+          "inicio": 2016,
+          "fin": null,
+          "motivo_cambio": "La guía de analíticos del PEF 2016 presenta a la CFE en el sector 53. La de 2015 la agrupaba en el sector 18, Energía."
+        }
+      ],
+      "historial_tipo": [
+        {
+          "inicio": 2016,
+          "fin": 2024,
+          "tipo": "Empresa productiva del Estado"
+        },
+        {
+          "inicio": 2025,
+          "fin": null,
+          "tipo": "Empresa pública del Estado"
+        }
+      ]
+    },
+    {
+      "id_ramo": "54",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Mujeres",
+          "siglas": "MUJERES",
+          "inicio": 2025,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2025 incorpora la asignación independiente con esta clave."
+        }
+      ]
+    },
+    {
+      "id_ramo": "55",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Agencia de Transformación Digital y Telecomunicaciones",
+          "siglas": "ATDT",
+          "inicio": 2025,
+          "fin": null,
+          "motivo_cambio": "El PEF de 2025 incorpora la asignación independiente con esta clave."
+        }
+      ]
+    },
+    {
+      "id_ramo": "56",
+      "tipo": "Administrativo",
+      "estatus_actual": "Activo",
+      "historial": [
+        {
+          "nombre": "Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar",
+          "siglas": "IMSS-BIENESTAR",
+          "inicio": 2026,
+          "fin": null,
+          "motivo_cambio": "El PEF presenta a IMSS-Bienestar con ramo propio. El IMSS conserva su clave sectorial 50."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trayectoria-laboral"
+version = "0.1.0"
+description = "Reconstrucción laboral documentada SINAVID y RUSP"
+requires-python = ">=3.10"
+dependencies = ["PyMuPDF>=1.24", "pytesseract>=0.3.10", "Pillow>=10", "pandas>=2.2,<4", "openpyxl>=3.1,<4", "xlrd>=2.0.1,<3"]
+
+[project.optional-dependencies]
+# Versiones de la API PaddleOCR 3.x documentada; CPU, Python 3.12 recomendado.
+imss = ["paddleocr==3.3.2", "paddlepaddle==3.2.2", "numpy>=1.26,<3"]
+
+[project.scripts]
+trayectoria-laboral = "extractor_sinavid.presentation.desktop:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
