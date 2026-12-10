@@ -1,10 +1,12 @@
 """Lectura IMSS por página; no modifica PdfReader ni Tesseract de SINAVID."""
 from pathlib import Path
+import os
 import re
 
 import pymupdf
 
 from ..infrastructure.paddle_ocr import PaddleOCRReader
+from ..infrastructure.rapid_ocr import RapidOCRReader
 from .models import ImssPage, ImssResult
 from .parser import parse_imss_pages
 
@@ -49,10 +51,10 @@ class ImssReader:
                     recognized = self.ocr.read(page)
                 except Exception as exc:
                     # No publicar un resultado que omita silenciosamente páginas escaneadas.
-                    raise ValueError(f"IMSS: no fue posible procesar la página {native.number} con PaddleOCR. {type(exc).__name__}: "
+                    raise ValueError(f"IMSS: no fue posible procesar la página {native.number} con {type(self.ocr).__name__} (RapidOCR/PaddleOCR). {type(exc).__name__}: "
                                      "Compruebe instalación del extra IMSS y modelos OCR.") from exc
                 if not recognized.text.strip():
-                    warnings.append(f"Página {native.number}: PaddleOCR no encontró texto; revisar la constancia.")
+                    warnings.append(f"Página {native.number}: OCR no encontró texto; revisar la constancia.")
                     pages.append(native)
                 else:
                     if any(line.confidence < .75 for line in recognized.lines):
@@ -62,4 +64,8 @@ class ImssReader:
 
 
 def load_imss(path: Path) -> ImssResult:
-    return ImssReader().read(path)
+    backend = os.getenv("TRAYECTORIA_IMSS_OCR", "rapid").lower()
+    if backend not in ("rapid", "paddle"):
+        raise ValueError("TRAYECTORIA_IMSS_OCR debe ser rapid o paddle.")
+    ocr = RapidOCRReader() if backend == "rapid" else PaddleOCRReader()
+    return ImssReader(ocr=ocr).read(path)

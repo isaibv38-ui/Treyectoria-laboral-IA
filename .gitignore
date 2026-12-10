@@ -18,3 +18,10 @@ datos/
 data/
 output/
 exports/
+
+# Modelos locales y documentos privados
+models/
+*.pdf
+*.xlsx
+*.xls
+*.cbm

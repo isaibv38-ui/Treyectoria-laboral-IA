@@ -336,7 +336,7 @@ def _links(episodes, blocks, issues, equivalences, catalog=None):
 
 def consolidate(sinavid: Result, rusp: RuspData, cutoff: date, *,
                 equivalences: tuple[Equivalence, ...] = (),
-                catalog: CatalogoInstitucional | None = None) -> Trajectory:
+                catalog: CatalogoInstitucional | None = None, reviewer=None) -> Trajectory:
     """No consulta red; corte explícito por el llamante para reproducibilidad."""
     if not isinstance(cutoff, date) or cutoff == date.max:
         raise ValueError("Fecha de corte inválida.")
@@ -350,6 +350,12 @@ def consolidate(sinavid: Result, rusp: RuspData, cutoff: date, *,
     episodes = _episodes(sinavid, cutoff, issues, events)
     blocks = _blocks(rusp, issues, events)
     links = _links(episodes, blocks, issues, equivalences, catalog)
+    if reviewer is not None:
+        try:
+            issues.extend(reviewer.review(episodes, blocks, links))
+        except Exception as exc:
+            issues.append(("IA_NO_DISPONIBLE", None, None, "IA local",
+                           f"No se pudo generar sugerencias ({type(exc).__name__}); se conserva el motor original."))
 
     # Ausencias: solo se informa falta de evidencia, nunca desempleo confirmado.
     for source, intervals in (

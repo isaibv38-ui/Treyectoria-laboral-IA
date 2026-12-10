@@ -11,6 +11,7 @@ from ..bootstrap import build_extractor
 from ..domain.models import Result
 from ..infrastructure.csv_table import export_csv
 from ..reconciliation.engine import consolidate
+from ..reconciliation.ai_review import ReviewAssistant
 from ..reconciliation.models import EVENT_HEADERS, ISSUE_HEADERS, EVIDENCE_HEADERS, Trajectory
 from ..reconciliation.normalization import read_equivalences
 from ..reconciliation.catalogo_institucional import CatalogoInstitucional, local_catalog_path
@@ -110,7 +111,8 @@ def build_trajectory(sinavid: Result | None, rusp: RuspData | None,
             pef_issue = f"Catálogo histórico PEF inválido: {exc}. Se conserva la homologación anterior."
         base = consolidate(sinavid if sinavid is not None else Result(),
                            rusp if rusp is not None else RuspData((), (), ()),
-                           cutoff, equivalences=equivalences, catalog=pef)
+                           cutoff, equivalences=equivalences, catalog=pef,
+                           reviewer=ReviewAssistant.from_environment())
         if pef_issue:
             from dataclasses import replace
             base = replace(base, issues=base.issues + (("CATALOGO_PEF_NO_DISPONIBLE",
@@ -131,7 +133,7 @@ class Desktop:
         self.rusp: RuspData | None = None
         self.imss: ImssResult | None = None
         self.closed = False
-        root.title("Trayectoria laboral | SINAVID, RUSP e IMSS")
+        root.title("Trayectoria laboral IA | SINAVID, RUSP e IMSS")
         root.geometry("1160x690")
         root.minsize(760, 480)
         toolbar = ttk.Frame(root, padding=12)

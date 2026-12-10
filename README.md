@@ -1,3 +1,7 @@
+# Trayectoria laboral IA
+
+Versión basada en el motor original con revisión asistida y OCR local. **[Instalación y uso de IA](INSTALL.md)**. Las instrucciones históricas que siguen corresponden al repositorio original; para esta rama prevalece INSTALL.md.
+
 # Trayectoria laboral SINAVID–RUSP–IMSS
 
 Aplicación de escritorio en Python/Tkinter. Procesa archivos localmente, no requiere
