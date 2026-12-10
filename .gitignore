@@ -1,8 +1,27 @@
-.venv/
 __pycache__/
-*.pyc
-models/
-*.cbm
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.env
+config/equivalencias.json
+# Expedientes y exportaciones personales: nunca incluirlos en Git.
 *.pdf
 *.xlsx
-*.json
+*.xls
+*.csv
+*.jsonl
+datos/
+data/
+output/
+exports/
+
+# Modelos locales y documentos privados
+models/
+*.pdf
+*.xlsx
+*.xls
+*.cbm
